@@ -1,0 +1,8 @@
+# Ignore everything by default, then allow only the code.
+# A whitelist keeps the course test images and the report out for good.
+*
+!.gitignore
+!README.md
+!code/
+code/*
+!code/Hora_Lavneet_P2.py
